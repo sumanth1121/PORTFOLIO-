@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sumanth P | Portfolio</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: #f5f7fb;
+        color: #2d2d2d;
+        line-height: 1.6;
+      }
+
+      /* ---------- HEADER / HERO ---------- */
+      header {
+        background: linear-gradient(135deg, #6c63ff, #00bfa6);
+        color: white;
+        padding: 70px 20px;
+        text-align: center;
+      }
+
+      header h1 {
+        font-size: 3rem;
+        margin-bottom: 10px;
+      }
+
+      header p {
+        font-size: 1.2rem;
+        margin-bottom: 25px;
+      }
+
+      .btn {
+        display: inline-block;
+        text-decoration: none;
+        color: white;
+        background: rgba(255, 255, 255, 0.2);
+        padding: 12px 24px;
+        margin: 6px;
+        border-radius: 30px;
+        transition: 0.3s;
+        font-weight: 500;
+      }
+
+      .btn:hover {
+        background: white;
+        color: #6c63ff;
+      }
+
+      .resume-btn {
+        background: white;
+        color: #6c63ff;
+        padding: 12px 26px;
+        border-radius: 30px;
+        font-weight: bold;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: 0.3s;
+        margin-top: 10px;
+      }
+
+      .resume-btn:hover {
+        background: #00bfa6;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      /* ---------- NAVBAR ---------- */
+      nav {
+        background: white;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      }
+
+      nav ul {
+        display: flex;
+        justify-content: center;
+        list-style: none;
+        padding: 15px;
+        flex-wrap: wrap;
+      }
+
+      nav ul li {
+        margin: 5px 15px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        font-weight: bold;
+        color: #6c63ff;
+      }
+
+      nav ul li a:hover {
+        color: #00bfa6;
+      }
+
+      /* ---------- SECTIONS ---------- */
+      section {
+        padding: 70px 10%;
+      }
+
+      h2 {
+        text-align: center;
+        color: #6c63ff;
+        margin-bottom: 40px;
+        font-size: 2.2rem;
+      }
+
+      /* ---------- CARD ---------- */
+      .card {
+        background: white;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+      }
+
+      /* ---------- SKILLS ---------- */
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+      }
+
+      .skill {
+        background: #6c63ff;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-size: 0.95rem;
+      }
+
+      /* ---------- PROJECTS ---------- */
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+      }
+
+      .project-title {
+        color: #00bfa6;
+        margin-bottom: 12px;
+        font-size: 1.3rem;
+      }
+
+      .contact a {
+        display: block;
+        text-align: center;
+        font-size: 1.1rem;
+        margin: 10px 0;
+        color: #6c63ff;
+        text-decoration: none;
+      }
+
+      footer {
+        background: #6c63ff;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Sumanth P</h1>
+      <p>Full Stack Developer | Machine Learning Enthusiast</p>
+
+      <a class="btn" target="_blank" href="https://github.com/sumanth1121"
+        >GitHub</a
+      >
+      <a
+        class="btn"
+        target="_blank"
+        href="https://www.linkedin.com/in/sumanth-p-983012369/"
+        >LinkedIn</a
+      >
+
+      <br />
+
+      <a class="resume-btn" href="./Sumanth  Resume.pdf" target="_blank">
+        📄 Download Resume
+      </a>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <a href="Sumanth_P_Resume.pdf" target="_blank" style="color: #00bfa6">
+            Resume
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I’m a Computer Science student and aspiring Full Stack Developer with
+          a passion for building real-world applications. I enjoy creating clean
+          user interfaces, powerful backend systems, and intelligent machine
+          learning solutions that solve meaningful problems.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill">Java</span>
+        <span class="skill">Spring Boot</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">Tailwind CSS</span>
+        <span class="skill">React</span>
+        <span class="skill">Python</span>
+        <span class="skill">Flask</span>
+        <span class="skill">NumPy</span>
+        <span class="skill">Pandas</span>
+        <span class="skill">Scikit-Learn</span>
+        <span class="skill">MySQL</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3 class="project-title">Liver Disease Detection</h3>
+          <p>
+            An end-to-end machine learning web application that predicts liver
+            disease based on patient medical data. Built using Python, Flask,
+            Scikit-Learn, and an interactive frontend for real-time predictions.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3 class="project-title">Real-Time Chat Application</h3>
+          <p>
+            A high-performance real-time chat platform developed using Node.js
+            and Socket.io. Supports instant messaging, low latency
+            communication, and real-time user presence across platforms.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <a href="mailto:sumanthpalyam1116@gmail.com"
+        >📧 sumanthpalyam1116@gmail.com</a
+      >
+      <a href="tel:+916281889602">📞 +91 62818 89602</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>© 2026 Sumanth P | Built with ❤️</footer>
+  </body>
+</html>
